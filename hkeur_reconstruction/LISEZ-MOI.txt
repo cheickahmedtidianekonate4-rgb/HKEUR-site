@@ -1,0 +1,4 @@
+HKEUR — maquette de reconstruction basée sur les captures SITE123 fournies.
+Les images du dossier assets sont des extraits recadrés des photographies visibles dans les captures d'écran, pas les fichiers originaux.
+Le formulaire est une démonstration uniquement : il n'envoie pas de messages.
+La carte/contact est libellée Côte d'Ivoire selon la consigne. Cette maquette n'est pas publiée et ne modifie ni SITE123, ni les DNS, ni le site Tiiny existant.

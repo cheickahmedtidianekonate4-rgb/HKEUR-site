@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="HKEUR : défense des droits humains, promotion de la paix et protection de l’environnement.">
+<title>HKEUR — Ensemble pour un meilleur avenir</title>
+<style>
+:root{--navy:#07182f;--navy2:#102b4c;--cream:#f5f1e9;--accent:#e8c7b9;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--navy);color:var(--white);font-family:Georgia,'Times New Roman',serif}
+header{position:sticky;top:0;z-index:10;background:rgba(5,11,24,.97);display:flex;align-items:center;justify-content:space-between;padding:12px clamp(18px,5vw,70px);gap:24px;border-bottom:1px solid rgba(255,255,255,.12)}
+.logo{width:76px;height:62px;background:#fff;color:#176b43;display:grid;place-items:center;font:bold 13px Arial;text-align:center;border-radius:50%;border:4px solid #176b43;flex:0 0 auto}
+nav{display:flex;gap:clamp(12px,3vw,36px);flex-wrap:wrap}nav a{color:#f3e5df;text-decoration:none;font-weight:bold;font-size:15px}nav a:hover{color:var(--accent)}
+.hero{min-height:570px;display:grid;grid-template-columns:42% 58%;background:var(--cream);color:#111}
+.hero-copy{padding:clamp(40px,7vw,100px) clamp(24px,5vw,70px);display:flex;flex-direction:column;justify-content:center}
+h1{font-size:clamp(42px,5vw,68px);line-height:1.06;margin:0 0 28px;font-style:italic}
+.hero-copy p{font-size:19px;color:#45413d;line-height:1.5}
+.hero-image{background:#172b43 url('assets/hero.jpg') center/cover no-repeat;min-height:440px}
+section{padding:82px clamp(20px,7vw,100px)}h2{text-align:center;font-size:36px;margin:0 0 18px} .rule{width:58px;height:4px;background:var(--accent);margin:0 auto 38px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;background:var(--navy2)}
+.about img{width:100%;height:330px;object-fit:cover}.about h2{text-align:left}.about .rule{margin:0 0 25px}.about p,.promo p{font-size:18px;line-height:1.65}
+.promo{background:linear-gradient(#06152ccc,#06152ccc),url('assets/promo.jpg') center/cover;text-align:left;min-height:350px;display:flex;flex-direction:column;justify-content:center}.promo h2{text-align:left;max-width:650px}.promo .rule{margin:0 0 24px}
+.services{background:#081a33}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;text-align:center}.cards article{padding:30px 24px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.12);border-radius:8px}.cards article p{color:#e1e7ee}.cards img{width:112px;height:112px;border-radius:50%;object-fit:cover;margin-bottom:18px}.cards h3{font-size:20px}.cards p{line-height:1.55}
+.testimonials{background:#102b4c}.quote{max-width:800px;margin:auto;display:flex;gap:28px;align-items:center}.quote img{width:150px;height:150px;object-fit:cover;border-radius:50%}.quote p{font-size:20px;line-height:1.6}
+.contact{background:#071426}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}.details p{line-height:1.8}.form{display:grid;gap:14px}.form input,.form textarea{padding:16px;border:0;background:#fff;color:#111;font:16px Georgia}.form textarea{min-height:130px}.form button{padding:16px;border:0;background:#e9e6e1;color:#17243a;font-weight:bold;cursor:pointer}.form button:hover{background:#e8c7b9}.form-note{font:14px Arial,sans-serif;color:#cbd5e1;line-height:1.5}
+footer{text-align:center;padding:25px;background:#050b18;color:#c9c9c9}
+@media(max-width:760px){header{align-items:flex-start;flex-direction:column}.hero{grid-template-columns:1fr}.hero-image{min-height:300px}.about,.contact-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.quote{flex-direction:column;text-align:center}section{padding:60px 22px}}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #e8c7b9;outline-offset:3px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="logo">🌿<br>HKEUR</div><nav>
+<a href="#accueil">Accueil</a><a href="#apropos">À Propos</a><a href="#services">Services</a><a href="#temoignages">TÉMOIGNAGES</a><a href="#contact">CONTACT</a>
+</nav></header>
+<main>
+<div class="hero" id="accueil"><div class="hero-copy"><h1>Ensemble<br>pour un<br>meilleur<br>avenir</h1><p>Défendons les droits humains et préservons notre planète.</p></div><div class="hero-image" role="img" aria-label="Échange entre deux personnes"></div></div>
+<section class="about" id="apropos"><img src="assets/about.jpg" alt="Réunion de travail"><div><h2>À propos de HKEUR</h2><div class="rule"></div><p>HKEUR est une organisation non gouvernementale qui se consacre aux droits de l’homme et à la protection de l’environnement. Notre mission est de défendre les droits de l’homme, d’œuvrer pour la paix mondiale et de promouvoir une planète saine pour tous.</p></div></section>
+<section class="promo"><h2>Rejoignez-nous pour<br>faire la différence</h2><div class="rule"></div><p>Soutenez nos efforts pour un monde pacifique et sain.</p></section>
+<section class="services" id="services"><h2>SERVICES</h2><div class="rule"></div><div class="cards">
+<article><img src="assets/services1.jpg" alt=""><h3>Défense des droits de l'homme</h3><p>Nous luttons pour la protection et le respect des droits de l'homme dans le monde entier, visant à garantir la justice et l'égalité pour tous.</p></article>
+<article><img src="assets/services2.jpg" alt=""><h3>Initiatives de consolidation de la paix</h3><p>Nos projets de consolidation de la paix visent à résoudre les conflits et à favoriser l'harmonie dans les communautés à l'échelle mondiale.</p></article>
+<article><img src="assets/services3.jpg" alt=""><h3>Préservation de l'environnement</h3><p>Nous travaillons pour un avenir durable en promouvant la conservation et la sensibilisation à l'environnement.</p></article>
+</div></section>
+<section class="testimonials" id="temoignages"><h2>TÉMOIGNAGES</h2><div class="rule"></div><div class="quote"><img src="assets/testimonial.jpg" alt="Portrait de témoignage"><p>« Je suis reconnaissant à HKEUR pour son engagement à préserver notre planète et à promouvoir des pratiques durables. »<br><strong>— Emily Clark, passionnée d'environnement</strong></p></div></section>
+<section class="contact" id="contact"><h2>CONTACT</h2><div class="rule"></div><div class="contact-grid"><div class="details"><p><strong>Courriel :</strong> contact@hkeur.org<br><strong>Téléphone :</strong> +225 611358540 · 0700354360<br><strong>Localisation :</strong> Côte d'Ivoire<br><strong>Horaires :</strong> Lun–Ven, 08:00–19:00</p><p>Vous pouvez nous contacter également sur WhatsApp.</p></div>
+<form class="form" onsubmit="event.preventDefault();alert('Formulaire de démonstration : aucun message n’a été envoyé.');"><input placeholder="Nom" required><input placeholder="Téléphone"><input type="email" placeholder="Adresse e-mail" required><textarea placeholder="Message" required></textarea><button type="submit">CONTACTEZ-NOUS</button><p class="form-note">Formulaire de démonstration : l’envoi réel sera activé après configuration et test du service de messagerie.</p></form></div></section>
+</main><footer>© HKEUR — Défendre les droits, protéger la planète, promouvoir la paix.</footer>
+</body></html>
